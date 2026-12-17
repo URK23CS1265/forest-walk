@@ -13,4 +13,14 @@ My portfolio as a walk through a moonlit forest and up a mountain. Scroll to wal
 
 ## About this repository
 
-This is the packaged site, static files with no build step. Deploy the folder as-is on Vercel, or serve it with any static server (for example `python -m http.server`).
+This repository contains the packaged site. You can deploy it directly to Vercel without a build step.
+
+## Preview locally
+
+From the repository root, start a local server with Python 3.
+
+```sh
+python -m http.server 8000 --bind 127.0.0.1
+```
+
+Open [Forest Walk](http://127.0.0.1:8000/) in a browser with WebGL 2 enabled. Keep the terminal open while you explore. Press Ctrl+C in the terminal to stop the server.
